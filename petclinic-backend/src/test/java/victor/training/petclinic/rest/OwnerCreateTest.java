@@ -95,7 +95,7 @@ class OwnerCreateTest {
             .andExpect(status().isCreated())
             .andExpect(header().exists("Location"));
 
-        assertThat(ownerRepository.findByLastNameStartingWith("Tesla")).isNotEmpty();
+        assertThat(ownerRepository.searchByQuery("tesla")).isNotEmpty();
     }
 
     @Test
