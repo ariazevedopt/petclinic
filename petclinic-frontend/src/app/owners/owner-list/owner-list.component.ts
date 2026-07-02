@@ -1,7 +1,7 @@
-import {Component, OnInit} from '@angular/core';
-import {OwnerService} from '../owner.service';
-import {Owner} from '../owner';
-import {Router} from '@angular/router';
+import { Component, OnInit } from '@angular/core';
+import { OwnerService } from '../owner.service';
+import { Owner } from '../owner';
+import { Router } from '@angular/router';
 import { finalize } from 'rxjs/operators';
 
 @Component({
@@ -11,23 +11,29 @@ import { finalize } from 'rxjs/operators';
 })
 export class OwnerListComponent implements OnInit {
   errorMessage: string;
-  lastName: string;
+  query = '';
   owners: Owner[];
-  listOfOwnersWithLastName: Owner[];
-  isOwnersDataReceived: boolean = false;
+  isOwnersDataReceived = false;
 
-  constructor(private router: Router, private ownerService: OwnerService) {
-
-  }
+  constructor(private router: Router, private ownerService: OwnerService) {}
 
   ngOnInit() {
     this.ownerService.getOwners().pipe(
-      finalize(() => {
-        this.isOwnersDataReceived = true;
-      })
+      finalize(() => { this.isOwnersDataReceived = true; })
     ).subscribe(
       owners => this.owners = owners,
-      error => this.errorMessage = error as any);
+      error => this.errorMessage = error as any
+    );
+  }
+
+  get filteredOwners(): Owner[] {
+    const q = this.query.toLowerCase();
+    if (!q) return this.owners ?? [];
+    return (this.owners ?? []).filter(o =>
+      [o.firstName, o.lastName, o.address, o.city, o.telephone,
+       ...(o.pets ?? []).map(p => p.name)]
+        .some(v => v?.toLowerCase().includes(q))
+    );
   }
 
   onSelect(owner: Owner) {
@@ -37,36 +43,5 @@ export class OwnerListComponent implements OnInit {
   addOwner() {
     this.router.navigate(['/owners/add']);
   }
-
-  searchByLastName(lastName: string)
-  {
-      console.log('inside search by last name starting with ' + (lastName));
-      if (lastName === '')
-      {
-      this.ownerService.getOwners()
-      .subscribe(
-            (owners) => {
-             this.owners = owners;
-            });
-      }
-      if (lastName !== '')
-      {
-      this.ownerService.searchOwners(lastName)
-      .subscribe(
-      (owners) => {
-
-       this.owners = owners;
-       console.log('this.owners ' + this.owners);
-
-       },
-       (error) =>
-       {
-         this.owners = null;
-       }
-      );
-
-      }
-  }
-
-
 }
+
