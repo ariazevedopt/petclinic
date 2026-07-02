@@ -127,7 +127,7 @@ public class OwnerTest {
     }
 
     @Test
-    void getAll() throws Exception {
+    void search_returnsAll_whenQueryIsBlank() throws Exception {
         List<OwnerDto> owners = search("/api/owners");
 
         assertThat(owners)
@@ -136,16 +136,26 @@ public class OwnerTest {
     }
 
     @Test
-    void getAllWithAddressFilter() throws Exception {
+    void search_byLastName_containsCaseInsensitive() throws Exception {
         Owner owner2 = TestData.anOwner();
         owner2.setLastName("JavaBeans");
-        int owner2Id = ownerRepository.save(owner2).getId();
+        ownerRepository.save(owner2);
 
-        List<OwnerDto> owners = search("/api/owners?lastName=Java");
+        List<OwnerDto> owners = search("/api/owners?query=javab");
 
         assertThat(owners)
-            .extracting(OwnerDto::getId, OwnerDto::getLastName)
-            .contains(Assertions.tuple(owner2Id, "JavaBeans"));
+            .extracting(OwnerDto::getLastName)
+            .contains("JavaBeans");
+    }
+
+    @Test
+    void search_byPetName() throws Exception {
+        // owner from @BeforeEach already has pet "Rosy"
+        List<OwnerDto> owners = search("/api/owners?query=rosy");
+
+        assertThat(owners)
+            .extracting(OwnerDto::getId)
+            .contains(ownerId);
     }
 
     private List<OwnerDto> search(String uriTemplate) throws Exception {
@@ -161,8 +171,8 @@ public class OwnerTest {
     }
 
     @Test
-    void getAllWithNameFilter_notFound() throws Exception {
-        List<OwnerDto> results = search("/api/owners?lastName=NonExistent");
+    void search_notFound() throws Exception {
+        List<OwnerDto> results = search("/api/owners?query=NonExistentXyz");
 
         assertThat(results).isEmpty();
     }
