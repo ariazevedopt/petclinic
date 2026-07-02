@@ -9,6 +9,7 @@ import victor.training.petclinic.model.Owner;
 
 public interface OwnerRepository extends Repository<Owner, Integer> {
 
+    @Query("SELECT DISTINCT o FROM Owner o LEFT JOIN FETCH o.pets p LEFT JOIN FETCH p.visits WHERE o.lastName LIKE :lastName%")
     List<Owner> findByLastNameStartingWith(String lastName);
 
     Optional<Owner> findById(int id);
