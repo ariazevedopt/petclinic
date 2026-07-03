@@ -1,0 +1,249 @@
+==> git: enabling project hooks (.githooks/)
+==> mvn install: petclinic-database
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------< victor.training.agentic:petclinic-database >-------------
+[INFO] Building petclinic-database 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ petclinic-database ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ petclinic-database ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ petclinic-database ---
+[INFO] skip non existing resourceDirectory /Users/ariazevedo/repos/petclinic/petclinic-database/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ petclinic-database ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ petclinic-database ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ petclinic-database ---
+[INFO] 
+[INFO] --- shade:3.5.3:shade (default) @ petclinic-database ---
+[INFO] Including io.zonky.test:embedded-postgres:jar:2.0.7 in the shaded jar.
+[INFO] Including io.zonky.test.postgres:embedded-postgres-binaries-windows-amd64:jar:16.2.0 in the shaded jar.
+[INFO] Including io.zonky.test.postgres:embedded-postgres-binaries-darwin-amd64:jar:16.2.0 in the shaded jar.
+[INFO] Including io.zonky.test.postgres:embedded-postgres-binaries-linux-amd64:jar:16.2.0 in the shaded jar.
+[INFO] Including io.zonky.test.postgres:embedded-postgres-binaries-linux-amd64-alpine:jar:16.2.0 in the shaded jar.
+[INFO] Including org.apache.commons:commons-lang3:jar:3.12.0 in the shaded jar.
+[INFO] Including org.apache.commons:commons-compress:jar:1.26.0 in the shaded jar.
+[INFO] Including org.tukaani:xz:jar:1.9 in the shaded jar.
+[INFO] Including commons-io:commons-io:jar:2.11.0 in the shaded jar.
+[INFO] Including commons-codec:commons-codec:jar:1.15 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.3 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.42.0 in the shaded jar.
+[INFO] Including io.zonky.test.postgres:embedded-postgres-binaries-darwin-arm64v8:jar:16.2.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:2.0.17 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-classic:jar:1.5.18 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-core:jar:1.5.18 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] logback-classic-1.5.18.jar, petclinic-database.jar define 199 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-classic/pom.properties
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-classic/pom.xml
+[WARNING]   - ch.qos.logback.classic.AsyncAppender
+[WARNING]   - ch.qos.logback.classic.BasicConfigurator
+[WARNING]   - ch.qos.logback.classic.ClassicConstants
+[WARNING]   - ch.qos.logback.classic.Level
+[WARNING]   - ch.qos.logback.classic.Logger
+[WARNING]   - ch.qos.logback.classic.LoggerContext
+[WARNING]   - ch.qos.logback.classic.PatternLayout
+[WARNING]   - ch.qos.logback.classic.ViewStatusMessagesServlet
+[WARNING]   - 189 more...
+[WARNING] commons-lang3-3.12.0.jar, petclinic-database.jar define 347 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.apache.commons/commons-lang3/pom.properties
+[WARNING]   - META-INF/maven/org.apache.commons/commons-lang3/pom.xml
+[WARNING]   - org.apache.commons.lang3.AnnotationUtils
+[WARNING]   - org.apache.commons.lang3.AnnotationUtils$1
+[WARNING]   - org.apache.commons.lang3.ArchUtils
+[WARNING]   - org.apache.commons.lang3.ArraySorter
+[WARNING]   - org.apache.commons.lang3.ArrayUtils
+[WARNING]   - org.apache.commons.lang3.BitField
+[WARNING]   - org.apache.commons.lang3.BooleanUtils
+[WARNING]   - org.apache.commons.lang3.CharEncoding
+[WARNING]   - 337 more...
+[WARNING] petclinic-database.jar, slf4j-api-2.0.17.jar define 57 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-api/pom.properties
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-api/pom.xml
+[WARNING]   - org.slf4j.ILoggerFactory
+[WARNING]   - org.slf4j.IMarkerFactory
+[WARNING]   - org.slf4j.Logger
+[WARNING]   - org.slf4j.LoggerFactory
+[WARNING]   - org.slf4j.LoggerFactoryFriend
+[WARNING]   - org.slf4j.MDC
+[WARNING]   - org.slf4j.MDC$1
+[WARNING]   - org.slf4j.MDC$MDCCloseable
+[WARNING]   - 47 more...
+[WARNING] embedded-postgres-binaries-darwin-amd64-16.2.0.jar, petclinic-database.jar define 1 overlapping resource: 
+[WARNING]   - postgres-darwin-x86_64.txz
+[WARNING] commons-codec-1.15.jar, petclinic-database.jar define 236 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/commons-codec/commons-codec/pom.properties
+[WARNING]   - META-INF/maven/commons-codec/commons-codec/pom.xml
+[WARNING]   - org.apache.commons.codec.BinaryDecoder
+[WARNING]   - org.apache.commons.codec.BinaryEncoder
+[WARNING]   - org.apache.commons.codec.CharEncoding
+[WARNING]   - org.apache.commons.codec.Charsets
+[WARNING]   - org.apache.commons.codec.CodecPolicy
+[WARNING]   - org.apache.commons.codec.Decoder
+[WARNING]   - org.apache.commons.codec.DecoderException
+[WARNING]   - org.apache.commons.codec.Encoder
+[WARNING]   - 226 more...
+[WARNING] embedded-postgres-binaries-darwin-arm64v8-16.2.0.jar, petclinic-database.jar define 1 overlapping resource: 
+[WARNING]   - postgres-darwin-arm_64.txz
+[WARNING] embedded-postgres-binaries-windows-amd64-16.2.0.jar, petclinic-database.jar define 1 overlapping resource: 
+[WARNING]   - postgres-windows-x86_64.txz
+[WARNING] embedded-postgres-binaries-linux-amd64-16.2.0.jar, petclinic-database.jar define 1 overlapping resource: 
+[WARNING]   - postgres-linux-x86_64.txz
+[WARNING] commons-compress-1.26.0.jar, petclinic-database.jar define 573 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.apache.commons/commons-compress/pom.properties
+[WARNING]   - META-INF/maven/org.apache.commons/commons-compress/pom.xml
+[WARNING]   - org.apache.commons.compress.MemoryLimitException
+[WARNING]   - org.apache.commons.compress.PasswordRequiredException
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveEntry
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveException
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveInputStream
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveOutputStream
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveStreamFactory
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveStreamProvider
+[WARNING]   - 563 more...
+[WARNING] checker-qual-3.42.0.jar, commons-codec-1.15.jar, commons-compress-1.26.0.jar, commons-io-2.11.0.jar, commons-lang3-3.12.0.jar, petclinic-database.jar, slf4j-api-2.0.17.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/LICENSE.txt
+[WARNING] embedded-postgres-binaries-linux-amd64-alpine-16.2.0.jar, petclinic-database.jar define 1 overlapping resource: 
+[WARNING]   - postgres-linux-x86_64-alpine_linux.txz
+[WARNING] commons-io-2.11.0.jar, petclinic-database.jar define 203 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/commons-io/commons-io/pom.properties
+[WARNING]   - META-INF/maven/commons-io/commons-io/pom.xml
+[WARNING]   - org.apache.commons.io.ByteOrderMark
+[WARNING]   - org.apache.commons.io.ByteOrderParser
+[WARNING]   - org.apache.commons.io.Charsets
+[WARNING]   - org.apache.commons.io.CopyUtils
+[WARNING]   - org.apache.commons.io.DirectoryWalker
+[WARNING]   - org.apache.commons.io.DirectoryWalker$CancelException
+[WARNING]   - org.apache.commons.io.EndianUtils
+[WARNING]   - org.apache.commons.io.FileCleaner
+[WARNING]   - 193 more...
+[WARNING] checker-qual-3.42.0.jar, commons-codec-1.15.jar, commons-compress-1.26.0.jar, commons-io-2.11.0.jar, commons-lang3-3.12.0.jar, embedded-postgres-2.0.7.jar, embedded-postgres-binaries-darwin-amd64-16.2.0.jar, embedded-postgres-binaries-darwin-arm64v8-16.2.0.jar, embedded-postgres-binaries-linux-amd64-16.2.0.jar, embedded-postgres-binaries-linux-amd64-alpine-16.2.0.jar, embedded-postgres-binaries-windows-amd64-16.2.0.jar, logback-classic-1.5.18.jar, logback-core-1.5.18.jar, petclinic-database.jar, postgresql-42.7.3.jar, slf4j-api-2.0.17.jar, xz-1.9.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] logback-core-1.5.18.jar, petclinic-database.jar define 474 overlapping classes and resources: 
+[WARNING]   - META-INF.versions.21.ch.qos.logback.core.property.ConsoleCharsetPropertyDefiner
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-core/pom.properties
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-core/pom.xml
+[WARNING]   - ch.qos.logback.core.Appender
+[WARNING]   - ch.qos.logback.core.AppenderBase
+[WARNING]   - ch.qos.logback.core.AsyncAppenderBase
+[WARNING]   - ch.qos.logback.core.AsyncAppenderBase$Worker
+[WARNING]   - ch.qos.logback.core.BasicStatusManager
+[WARNING]   - ch.qos.logback.core.ConsoleAppender
+[WARNING]   - ch.qos.logback.core.Context
+[WARNING]   - 464 more...
+[WARNING] embedded-postgres-2.0.7.jar, petclinic-database.jar define 29 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.zonky.test/embedded-postgres/pom.properties
+[WARNING]   - META-INF/maven/io.zonky.test/embedded-postgres/pom.xml
+[WARNING]   - io.zonky.test.db.postgres.embedded.ConnectionInfo
+[WARNING]   - io.zonky.test.db.postgres.embedded.DatabaseConnectionPreparer
+[WARNING]   - io.zonky.test.db.postgres.embedded.DatabasePreparer
+[WARNING]   - io.zonky.test.db.postgres.embedded.DefaultPostgresBinaryResolver
+[WARNING]   - io.zonky.test.db.postgres.embedded.DefaultPostgresBinaryResolver$Resource
+[WARNING]   - io.zonky.test.db.postgres.embedded.EmbeddedPostgres
+[WARNING]   - io.zonky.test.db.postgres.embedded.EmbeddedPostgres$1
+[WARNING]   - io.zonky.test.db.postgres.embedded.EmbeddedPostgres$2
+[WARNING]   - 19 more...
+[WARNING] checker-qual-3.42.0.jar, petclinic-database.jar define 369 overlapping classes: 
+[WARNING]   - org.checkerframework.checker.builder.qual.CalledMethods
+[WARNING]   - org.checkerframework.checker.builder.qual.NotCalledMethods
+[WARNING]   - org.checkerframework.checker.builder.qual.ReturnsReceiver
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.CalledMethods
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.CalledMethodsBottom
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.CalledMethodsPredicate
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.EnsuresCalledMethods
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.EnsuresCalledMethods$List
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.EnsuresCalledMethodsIf
+[WARNING]   - org.checkerframework.checker.calledmethods.qual.EnsuresCalledMethodsIf$List
+[WARNING]   - 359 more...
+[WARNING] petclinic-database.jar, postgresql-42.7.3.jar define 489 overlapping classes and resources: 
+[WARNING]   - META-INF/LICENSE
+[WARNING]   - META-INF/licenses/com.ongres.scram/client-2.1/LICENSE
+[WARNING]   - META-INF/licenses/com.ongres.scram/common-2.1/LICENSE
+[WARNING]   - META-INF/licenses/com.ongres.stringprep/saslprep-1.1/LICENSE
+[WARNING]   - META-INF/licenses/com.ongres.stringprep/stringprep-1.1/LICENSE
+[WARNING]   - org.postgresql.Driver
+[WARNING]   - org.postgresql.Driver$1
+[WARNING]   - org.postgresql.Driver$ConnectThread
+[WARNING]   - org.postgresql.PGConnection
+[WARNING]   - org.postgresql.PGEnvironment
+[WARNING]   - 479 more...
+[WARNING] petclinic-database.jar, xz-1.9.jar define 116 overlapping classes: 
+[WARNING]   - org.tukaani.xz.ARMOptions
+[WARNING]   - org.tukaani.xz.ARMThumbOptions
+[WARNING]   - org.tukaani.xz.ArrayCache
+[WARNING]   - org.tukaani.xz.BCJCoder
+[WARNING]   - org.tukaani.xz.BCJDecoder
+[WARNING]   - org.tukaani.xz.BCJEncoder
+[WARNING]   - org.tukaani.xz.BCJOptions
+[WARNING]   - org.tukaani.xz.BasicArrayCache
+[WARNING]   - org.tukaani.xz.BasicArrayCache$1
+[WARNING]   - org.tukaani.xz.BasicArrayCache$CacheMap
+[WARNING]   - 106 more...
+[WARNING] commons-codec-1.15.jar, commons-compress-1.26.0.jar, commons-io-2.11.0.jar, commons-lang3-3.12.0.jar, petclinic-database.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/NOTICE.txt
+[WARNING] commons-compress-1.26.0.jar, petclinic-database.jar, slf4j-api-2.0.17.jar, xz-1.9.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /Users/ariazevedo/repos/petclinic/petclinic-database/target/petclinic-database.jar with /Users/ariazevedo/repos/petclinic/petclinic-database/target/petclinic-database-1.0-shaded.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ petclinic-database ---
+[INFO] Installing /Users/ariazevedo/repos/petclinic/petclinic-database/pom.xml to /Users/ariazevedo/.m2/repository/victor/training/agentic/petclinic-database/1.0/petclinic-database-1.0.pom
+[INFO] Installing /Users/ariazevedo/repos/petclinic/petclinic-database/target/petclinic-database.jar to /Users/ariazevedo/.m2/repository/victor/training/agentic/petclinic-database/1.0/petclinic-database-1.0.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.580 s
+[INFO] Finished at: 2026-06-29T13:24:38-07:00
+[INFO] ------------------------------------------------------------------------
+==> mvn install: petclinic-backend
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------< victor.training.agentic:petclinic-backend >--------------
+[INFO] Building petclinic-backend 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.13:prepare-agent (prepare-agent) @ petclinic-backend ---
+[INFO] argLine set to -javaagent:/Users/ariazevedo/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/Users/ariazevedo/repos/petclinic/petclinic-backend/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ petclinic-backend ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ petclinic-backend ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 57 source files with javac [debug parameters release 21] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.616 s
+[INFO] Finished at: 2026-06-29T13:24:41-07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project petclinic-backend: Fatal error compiling: java.lang.ExceptionInInitializerError: com.sun.tools.javac.code.TypeTag :: UNKNOWN -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
